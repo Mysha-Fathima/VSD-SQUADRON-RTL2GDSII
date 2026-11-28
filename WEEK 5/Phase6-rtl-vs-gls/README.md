@@ -75,11 +75,13 @@ flowchart LR
 
 **📸 SS 6.1 — table printed by the comparison command**
 
-<img width="1090" src="PASTE_LINK_SS6_1" />
+<img width="877" height="92" alt="image" src="https://github.com/user-attachments/assets/4aef6b4e-3f64-4905-a2c3-673f94301921" />
+
 
 **📸 SS 6.2 — RTL log lines (`Passed` and `Failed`)**
 
-<img width="1090" src="PASTE_LINK_SS6_2" />
+<img width="1006" height="55" alt="image" src="https://github.com/user-attachments/assets/3fb5f942-98f8-4f2d-ab01-aae1809279f4" />
+
 
 ## 5 · ❓ Do the outputs match exactly?
 
