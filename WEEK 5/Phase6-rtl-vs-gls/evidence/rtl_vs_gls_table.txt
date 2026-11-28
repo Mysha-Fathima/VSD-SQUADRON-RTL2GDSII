@@ -1,0 +1,3 @@
+test | RTL result | GLS result | RTL vcd | GL vcd
+gpio_mgmt | Monitor: Test Mgmt GPIO (RTL) Passed | Monitor: Test Mgmt GPIO (GL) Passed | 32K | 32K
+pll | Monitor: Test PLL Failed | Monitor: Test PLL Failed | 488K | 508K

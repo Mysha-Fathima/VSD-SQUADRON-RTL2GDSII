@@ -1,0 +1,58 @@
+[*]
+[*] GTKWave Analyzer v4.0.0-prealpha (e40ba79) (w)1999-2022 BSI
+[*] Sat Nov 28 15:52:30 2026
+[*]
+[dumpfile] "/home/mysha/work/vsdsquadron-soc/caravel_mgmt_soc_litex/verilog/dv/tests-caravel/gpio_mgmt/GL-gpio_mgmt.vcd"
+[dumpfile_mtime] "Sat Nov 28 08:52:24 2026"
+[dumpfile_size] 32637
+[savefile] "/home/mysha/work/vsdsquadron-soc/caravel_mgmt_soc_litex/verilog/dv/tests-caravel/gpio_mgmt/gpio_view.gtkw"
+[timestart] 0
+[size] 977 878
+[pos] -1 -1
+*-28.406300 -1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+[markername] AA
+[markername] BB
+[markername] CC
+[markername] DD
+[markername] EE
+[markername] FF
+[markername] GG
+[markername] HH
+[markername] II
+[markername] JJ
+[markername] KK
+[markername] LL
+[markername] MM
+[markername] NN
+[markername] OO
+[markername] PP
+[markername] QQ
+[markername] RR
+[markername] SS
+[markername] TT
+[markername] UU
+[markername] VV
+[markername] WW
+[markername] XX
+[markername] YY
+[markername] ZZ
+[treeopen] gpio_mgmt_tb.
+[sst_width] 297
+[signals_width] 132
+[sst_expanded] 1
+[sst_vpaned_height] 249
+@28
+gpio_mgmt_tb.RSTB
+gpio_mgmt_tb.VSS
+@22
+gpio_mgmt_tb.checkbits[15:0]
+@28
+gpio_mgmt_tb.clock
+gpio_mgmt_tb.flash_clk
+gpio_mgmt_tb.gpio
+@22
+gpio_mgmt_tb.mprj_io[37:0]
+@28
+gpio_mgmt_tb.power1
+[pattern_trace] 1
+[pattern_trace] 0
