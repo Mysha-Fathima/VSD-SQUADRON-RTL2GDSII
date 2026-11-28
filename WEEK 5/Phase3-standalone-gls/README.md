@@ -136,8 +136,8 @@ Result per test:
 **✅ Checklist**
 - [x] Standalone include list fixed
 - [x] Script for all 7 tests prepared and run
-- [x] ⏳ All 7 results recorded
-- [x] ⏳ Comparison with Week 3 written
+- [x] All 7 results recorded
+- [x] Comparison with Week 3 written
 
 **💡 What I learned:** the cost of gate-level simulation depends on how much of the chip is gate-level. Making only the block under test gate-level is much cheaper than making the whole SoC gate-level.
 
