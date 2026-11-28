@@ -1,0 +1,18 @@
+--- pass_thru_fix/pass_thru_fix_tb.v.bak	2026-11-28 10:34:57.605924291 +0000
++++ pass_thru_fix/pass_thru_fix_tb.v	2026-11-28 10:34:57.614327360 +0000
+@@ -73,6 +73,7 @@
+ 
+     // First define tasks for SPI functions
+ 
++	integer i;
+ 	task start_csb;
+ 	    begin
+ 		SCK <= 1'b0;
+@@ -183,7 +184,6 @@
+ 	    end
+ 	end
+ 
+-	integer i;
+ 
+ 	reg [7:0] tbdata;
+ 

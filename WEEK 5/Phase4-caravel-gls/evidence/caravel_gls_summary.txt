@@ -1,0 +1,13 @@
+test            | RTL (Week 3) | GLS
+gpio_mgmt       | PASS | PASS
+hkspi           | PASS | PASS
+hkspi_power     | PASS | PASS
+mem             | PASS | PASS
+pass_thru_fix   | PASS | PASS
+pullupdown      | PASS | PASS
+spi_master      | PASS | PASS
+sram_exec       | PASS | PASS
+uart            | PASS | PASS
+user_pass_thru  | PASS | PASS
+pll             | FAIL | FAIL
+sysctrl         | FAIL | FAIL (timeout)

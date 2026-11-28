@@ -1,0 +1,18 @@
+--- hkspi_power/hkspi_power_tb.v.bak	2026-11-28 10:34:57.577763655 +0000
++++ hkspi_power/hkspi_power_tb.v	2026-11-28 10:34:57.590236238 +0000
+@@ -64,6 +64,7 @@
+ 
+     // First define tasks for SPI functions
+ 
++	integer i;
+ 	task start_csb;
+ 	    begin
+ 		SCK <= 1'b0;
+@@ -130,7 +131,6 @@
+ 	    end
+ 	endtask
+ 	
+-	integer i;
+ 
+     // Now drive the digital signals on the housekeeping SPI
+ 	reg [7:0] tbdata;

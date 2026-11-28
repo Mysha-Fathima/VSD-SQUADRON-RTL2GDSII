@@ -1,0 +1,18 @@
+--- user_pass_thru/user_pass_thru_tb.v.bak	2026-11-28 10:34:57.632816688 +0000
++++ user_pass_thru/user_pass_thru_tb.v	2026-11-28 10:34:57.643896349 +0000
+@@ -66,6 +66,7 @@
+ 
+     // First define tasks for SPI functions
+ 
++	integer i;
+ 	task start_csb;
+ 	    begin
+ 		SCK <= 1'b0;
+@@ -132,7 +133,6 @@
+ 	    end
+ 	endtask
+ 	
+-	integer i;
+ 
+     // Now drive the digital signals on the housekeeping SPI
+ 	reg [7:0] tbdata;
