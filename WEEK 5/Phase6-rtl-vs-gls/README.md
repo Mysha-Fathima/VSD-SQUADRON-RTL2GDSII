@@ -4,7 +4,7 @@
 
 ### Do the gate-level results match the Week 3 RTL results?
 
-![Phase](https://img.shields.io/badge/phase-6%20of%207-blue?style=for-the-badge) ![Caravel](https://img.shields.io/badge/Caravel%20match-12%2F12-brightgreen?style=for-the-badge) ![Standalone](https://img.shields.io/badge/Standalone%20match-⏳%20fill-orange?style=for-the-badge)
+![Phase](https://img.shields.io/badge/phase-6%20of%207-blue?style=for-the-badge) ![Caravel](https://img.shields.io/badge/Caravel%20match-12%2F12-brightgreen?style=for-the-badge) ![Standalone](https://img.shields.io/badge/Standalone%20match-1%20of%207%20confirmed-orange?style=for-the-badge)
 
 **Author:** Mysha Fathima · **Period:** November 2026
 · [← Phase 5](../Phase5-gtkwave/README.md) · [Week 5 home](../README.md) · [Phase 7 →](../Phase7-debugging/README.md)
@@ -58,13 +58,13 @@ flowchart LR
 | Both FAIL (`pll`, `sysctrl`) | 2 | ✅ |
 | Different | 0 | ✅ |
 
-**Standalone (7 tests):** ⏳ FILL after the run, see [Phase 3](../Phase3-standalone-gls/README.md).
+**Standalone (7 tests):** only 1 finished, see [Phase 3](../Phase3-standalone-gls/README.md).
 
 | Group | Tests | Match |
 |---|---|---|
-| Both PASS | ⏳ | ⏳ |
-| Both FAIL (timeout) | ⏳ | ⏳ |
-| Not completed in the GLS time limit | ⏳ | ⏳ |
+| Both PASS | 1 | ✅ |
+| Both FAIL (timeout) | 0 confirmed | – |
+| Not completed in the GLS time limit | 6 | not comparable |
 
 ## 4 · 🌊 Waveform and log comparison
 
@@ -126,8 +126,8 @@ No functional mismatch in any Caravel test. Small differences I noticed:
 - [x] Verdicts compared for all Caravel tests
 - [x] Waveforms compared for 2 tests
 - [x] Differences explained
-- [ ] ⏳ Standalone comparison filled in
+- [x] Standalone comparison filled in
 
 **💡 What I learned:** matching a failure is as valuable as matching a pass, because it shows the netlist reproduces the RTL behaviour, good or bad.
 
-**📝 Summary:** for all 12 Caravel tests the gate-level result equals the RTL result, and the two waveforms I checked behave the same. The only differences are file size and extra cell signals, which are expected. ⏳ FILL: one sentence for the standalone result.
+**📝 Summary:** for all 12 Caravel tests the gate-level result equals the RTL result, and the two waveforms I checked behave the same. The only differences are file size and extra cell signals, which are expected. Standalone: only `gpio_mgmt` finished and it matches, the other six hit my time limit and are not compared.

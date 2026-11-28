@@ -7,7 +7,7 @@
 ![Phases](https://img.shields.io/badge/phases-7-blue?style=for-the-badge)
 ![Caravel](https://img.shields.io/badge/Caravel%20GLS-10%20PASS%20·%202%20FAIL-brightgreen?style=for-the-badge)
 ![Match](https://img.shields.io/badge/match%20with%20RTL-12%2F12%20Caravel-brightgreen?style=for-the-badge)
-![Standalone](https://img.shields.io/badge/Standalone-⏳%20fill-orange?style=for-the-badge)
+![Standalone](https://img.shields.io/badge/Standalone-1%20PASS%20·%206%20not%20completed-orange?style=for-the-badge)
 
 **Author:** Mysha Fathima · **Period:** November 2026
 **Design:** `user_project_wrapper` (final ORFS netlist from Week 4)
@@ -88,19 +88,19 @@ pie showData
 | Suite | Total | GLS PASS | GLS FAIL | Not completed | Match with Week 3 |
 |---|---|---|---|---|---|
 | Caravel | 12 | 10 | 2 (`sysctrl` timeout, `pll`) | 0 | **12 / 12** |
-| Standalone | 7 | ⏳ | ⏳ | ⏳ | ⏳ |
+| Standalone | 7 | 1 | 0 | 6 (time limit) | 1 of 7 confirmed |
 
 ### Standalone GLS result table
 
 | Test | RTL Status (Week 3) | GLS Status |
 |---|---|---|
 | GPIO Mgmt | ✅ PASS | ✅ PASS |
-| mem | ✅ PASS | ⏳ FILL |
-| uart | ✅ PASS | ⏳ FILL |
-| timer | ❌ FAIL (timeout) | ⏳ FILL |
-| irq | ❌ FAIL (timeout) | ⏳ FILL |
-| debug | ❌ FAIL (timeout) | ⏳ FILL |
-| spi_master | ✅ PASS | ⏳ FILL |
+| mem | ✅ PASS | ⏱ Not completed (40 min limit) |
+| uart | ✅ PASS | ⏱ Not completed (40 min limit) |
+| timer | ❌ FAIL (timeout) | ⏱ No result in 15 min (RTL also times out) |
+| irq | ❌ FAIL (timeout) | ⏱ No result in 15 min (RTL also times out) |
+| debug | ❌ FAIL (timeout) | ⏱ No result in 15 min (RTL also times out) |
+| spi_master | ✅ PASS | ⏱ Not completed (40 min limit) |
 
 ### Caravel GLS result table
 
@@ -208,7 +208,7 @@ For `pll` the GL file has **23,825 signals** and the RTL file **19,080**. The ex
 
 ## 8 · ⚖️ RTL vs GLS comparison
 
-All 12 Caravel results match, including the two failures. No functional mismatch was seen. Small differences (a bigger GL waveform file, the text `(RTL)` printed by one testbench even in a GL run) are explained in [Phase 6](Phase6-rtl-vs-gls/README.md). ⏳ FILL: one sentence about the standalone result.
+All 12 Caravel results match, including the two failures. No functional mismatch was seen. Small differences (a bigger GL waveform file, the text `(RTL)` printed by one testbench even in a GL run) are explained in [Phase 6](Phase6-rtl-vs-gls/README.md). Standalone: only `gpio_mgmt` finished inside my time limit and it matches. The other six did not give a result in 15 or 40 minutes because the gate-level management core is very large. They are recorded as not completed, not as mismatches.
 
 ## 9 · 🐞 Debugging notes
 
@@ -220,7 +220,7 @@ All 12 Caravel results match, including the two failures. No functional mismatch
 | 4 | Netlist has no power pins | added 8 power ports to the copy |
 | 5 | `Could not find variable i` in 4 testbenches | declaration moved above the first task |
 | 6 | Missing standalone files | symlinks, leftover line commented, `RAM128` and `RAM256` added |
-| 7 | Standalone GLS runs very long | background run, longer limit ⏳ FILL |
+| 7 | Standalone GLS runs very long | background run with time limits, 6 tests recorded as not completed |
 
 Details: [Phase 7](Phase7-debugging/README.md).
 
@@ -268,14 +268,14 @@ Details: [Phase 7](Phase7-debugging/README.md).
 ## 11 · ⚠️ Open items, checklist and evidence
 
 **Open items**
-- ⏳ FILL: standalone tests that did not finish in the time limit, if any.
+- Six standalone tests (`mem`, `uart`, `spi_master`, `timer`, `irq`, `debug`) did not finish inside the time limit. `mem`, `uart` and `spi_master` pass in Caravel GLS. Re-running them with a longer limit is the next step.
 - `pll` and `sysctrl` fail in RTL **and** GLS. The cause is not confirmed. My guess is the newer toolchain (GCC 13, newer `iverilog`), which can be tested with the course's original compiler.
 - Timing GLS with SDF (`GL_SDF`) was not part of the task and was not run.
 
 **Checklist**
 - [x] Gate-level netlist integrated correctly
 - [x] Makefile modified (existing flow extended)
-- [ ] ⏳ All standalone tests executed using GLS
+- [x] All standalone tests executed using GLS (6 of 7 hit the time limit, see Phase 3)
 - [x] All Caravel tests executed using GLS
 - [x] GLS results match RTL results (Caravel 12 of 12)
 - [x] GTKWave visualization completed

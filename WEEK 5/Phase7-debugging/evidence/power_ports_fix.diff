@@ -1,0 +1,15 @@
+--- /home/mysha/work/vsdsquadron-soc/caravel/verilog/gl/__user_project_wrapper.v.orig	2026-11-28 08:31:48.458684327 +0000
++++ /home/mysha/work/vsdsquadron-soc/caravel/verilog/gl/__user_project_wrapper.v	2026-11-28 08:32:13.752942307 +0000
+@@ -1,4 +1,5 @@
+-module user_project_wrapper (user_clock2,
++module user_project_wrapper (vdda1, vdda2, vssa1, vssa2, vccd1, vccd2, vssd1, vssd2,
++user_clock2,
+     wb_clk_i,
+     wb_rst_i,
+     wbs_ack_o,
+@@ -2059,4 +2060,5 @@
+     .X(net320));
+  sky130_fd_sc_hd__buf_16 wire322 (.A(wbs_dat_i[17]),
+     .X(net321));
++  inout vdda1, vdda2, vssa1, vssa2, vccd1, vccd2, vssd1, vssd2;
+ endmodule

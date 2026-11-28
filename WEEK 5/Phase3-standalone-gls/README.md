@@ -4,7 +4,7 @@
 
 ### The 7 `tests-standalone` tests, re-run with the gate-level wrapper
 
-![Phase](https://img.shields.io/badge/phase-3%20of%207-blue?style=for-the-badge) ![Tests](https://img.shields.io/badge/tests-7-blue?style=for-the-badge) ![Status](https://img.shields.io/badge/results-⏳%20fill-orange?style=for-the-badge)
+![Phase](https://img.shields.io/badge/phase-3%20of%207-blue?style=for-the-badge) ![Tests](https://img.shields.io/badge/tests-7-blue?style=for-the-badge) ![Status](https://img.shields.io/badge/results-1%20PASS%20·%206%20time%20limit-orange?style=for-the-badge)
 
 **Author:** Mysha Fathima · **Period:** November 2026
 · [← Phase 2](../Phase2-makefile-modification/README.md) · [Week 5 home](../README.md) · [Phase 4 →](../Phase4-caravel-gls/README.md)
@@ -37,14 +37,14 @@ Run every test in `tests-standalone` in gate-level mode, decide PASS or FAIL, an
 | Test | RTL Status (Week 3) | GLS Status |
 |---|---|---|
 | GPIO Mgmt | ✅ PASS | ✅ PASS |
-| mem | ✅ PASS | ⏳ FILL |
-| uart | ✅ PASS | ⏳ FILL |
-| timer | ❌ FAIL (timeout) | ⏳ FILL |
-| irq | ❌ FAIL (timeout) | ⏳ FILL |
-| debug | ❌ FAIL (timeout) | ⏳ FILL |
-| spi_master | ✅ PASS | ⏳ FILL |
+| mem | ✅ PASS | ⏱ Not completed (40 min limit) |
+| uart | ✅ PASS | ⏱ Not completed (40 min limit) |
+| timer | ❌ FAIL (timeout) | ⏱ No result in 15 min (RTL also times out) |
+| irq | ❌ FAIL (timeout) | ⏱ No result in 15 min (RTL also times out) |
+| debug | ❌ FAIL (timeout) | ⏱ No result in 15 min (RTL also times out) |
+| spi_master | ✅ PASS | ⏱ Not completed (40 min limit) |
 
-**Match with Week 3:** ⏳ FILL (for example "6 of 7 match, `mem` did not complete in the time limit")
+**Match with Week 3:** 1 of 7 confirmed (`gpio_mgmt`). The other 6 did not finish in the time limit, so they are not compared.
 
 > A timeout in **both** RTL and GLS counts as a match. A test that did not finish inside my time limit is recorded as **not completed**, not as PASS or FAIL.
 
@@ -102,17 +102,17 @@ In RTL the management core is a few thousand lines of behaviour. In standalone G
 
 ## 6 · 🔎 Observations per test
 
-⏳ FILL after the run:
+Result per test:
 
 | Test | Log line that decided the result | Comment |
 |---|---|---|
 | gpio_mgmt | `Monitor: Test Mgmt GPIO (GL) Passed` | matches RTL |
-| mem | ⏳ | ⏳ |
-| uart | ⏳ | ⏳ |
-| timer | ⏳ | ⏳ |
-| irq | ⏳ | ⏳ |
-| debug | ⏳ | ⏳ |
-| spi_master | ⏳ | ⏳ |
+| mem | no `Monitor` line in 40 min | passes in Caravel GLS, so this is a runtime limit |
+| uart | no `Monitor` line in 40 min | passes in Caravel GLS, so this is a runtime limit |
+| timer | no `Monitor` line in 15 min | RTL also ends in a timeout, consistent |
+| irq | no `Monitor` line in 15 min | RTL also ends in a timeout, consistent |
+| debug | no `Monitor` line in 15 min | RTL also ends in a timeout, consistent |
+| spi_master | no `Monitor` line in 40 min | passes in Caravel GLS, so this is a runtime limit |
 
 ## 7 · 💻 Commands used
 
@@ -141,4 +141,4 @@ In RTL the management core is a few thousand lines of behaviour. In standalone G
 
 **💡 What I learned:** the cost of gate-level simulation depends on how much of the chip is gate-level. Making only the block under test gate-level is much cheaper than making the whole SoC gate-level.
 
-**📝 Summary:** ⏳ FILL after the run, for example: "X of 7 standalone tests match Week 3. Y did not complete in the time limit because the gate-level management core is very large."
+**📝 Summary:** Only `gpio_mgmt` finished and matches Week 3 (PASS). The other 6 standalone tests gave no result inside my time limits because the gate-level management core is very large, so they are recorded as not completed. The same blocks pass in Caravel GLS.

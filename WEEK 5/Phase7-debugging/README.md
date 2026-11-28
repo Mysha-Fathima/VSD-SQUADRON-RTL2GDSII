@@ -4,7 +4,7 @@
 
 ### Every problem I hit while moving from RTL to gate-level simulation
 
-![Phase](https://img.shields.io/badge/phase-7%20of%207-blue?style=for-the-badge) ![Solved](https://img.shields.io/badge/issues%20solved-11-brightgreen?style=for-the-badge) ![Open](https://img.shields.io/badge/open-⏳%20fill-orange?style=for-the-badge)
+![Phase](https://img.shields.io/badge/phase-7%20of%207-blue?style=for-the-badge) ![Solved](https://img.shields.io/badge/issues%20solved-11-brightgreen?style=for-the-badge) ![Open](https://img.shields.io/badge/open-6%20standalone%20not%20completed-orange?style=for-the-badge)
 
 **Author:** Mysha Fathima · **Period:** November 2026
 · [← Phase 6](../Phase6-rtl-vs-gls/README.md) · [Week 5 home](../README.md)
@@ -64,7 +64,7 @@ flowchart TD
 | 9 | Standalone: `gl/mgmt_core.v`, `gl/DFFRAM.v` missing | `iverilog` | symlink, leftover line commented | ✅ |
 | 10 | Standalone: `Unknown module type RAM128 / RAM256` | `iverilog` | appended both to the include list | ✅ |
 | 11 | RTL re-run failed: numbered `gpio_defaults` files and `debug_regs` | `iverilog` | commented the numbered lines, added `debug_regs.v` | ✅ |
-| 12 | Standalone GLS does not finish in 40 minutes | runtime | see section 4.5 | ⏳ FILL |
+| 12 | Standalone GLS does not finish in 40 minutes | runtime | see section 4.5 | ⚠️ documented |
 
 ## 4 · 🧪 The main issues in detail
 
@@ -128,9 +128,9 @@ flowchart TD
 <img width="1555" height="540" alt="image" src="https://github.com/user-attachments/assets/1d539a58-5fd5-4ae9-a2e5-ed17fc1b86a4" />
 
 
-⏳ FILL after the run (keep the sentence that is true):
-- *"`mem`, `uart` and `spi_master` did not finish inside the 40-minute limit in standalone GLS. The same tests pass in Caravel GLS, so I treat this as a runtime limit of my laptop, not as a mismatch."*
-- *or, if re-run with a longer limit:* *"With a 4-hour limit `<test>` finished with `<result>`, matching RTL."*
+**Final result:**
+- *"`mem`, `uart` and `spi_master` did not finish inside 40 minutes, and `timer`, `irq`, `debug` did not finish inside 15 minutes, in standalone GLS. `mem`, `uart` and `spi_master` pass in Caravel GLS, and `timer`, `irq`, `debug` time out in RTL too, so I treat this as a runtime limit of my laptop, not as a mismatch."*
+
 
 ## 5 · 🔧 Problems with my own scripts
 
@@ -161,14 +161,14 @@ My first result-reading script missed lowercase `passed` and other wording (`UAR
 ## 8 · 📌 Final status and summary
 
 - **Caravel:** no mismatch, 12 of 12 match Week 3.
-- **Standalone:** ⏳ FILL
+- **Standalone:** only `gpio_mgmt` finished (PASS). The other six hit the time limit and are recorded as not completed.
 - **`pll` and `sysctrl`:** fail in RTL and in GLS. The cause is not confirmed. My guess is the newer toolchain (GCC 13 and a newer `iverilog`), which can be tested with the course's original compiler.
 
 **✅ Checklist**
 - [x] Issues described
 - [x] Debugging steps documented
 - [x] Resolution or status written for each
-- [ ] ⏳ Standalone status filled
+- [x] Standalone status filled
 
 **🗃️ Evidence:** [`evidence/`](evidence/): `power_ports_fix.diff`, error logs, include list backups
 

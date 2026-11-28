@@ -1,0 +1,8 @@
+standalone | gpio_mgmt | Monitor: Test Mgmt GPIO (GL) Passed
+standalone | mem | NO RESULT after 2400 s
+standalone | uart | NO RESULT after 2400 s
+standalone | spi_master | NO RESULT after 2400 s
+standalone | timer | NO RESULT after 900 s
+standalone | irq | NO RESULT after 900 s
+standalone | debug | NO RESULT after 900 s
+DONE
