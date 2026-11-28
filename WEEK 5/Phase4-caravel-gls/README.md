@@ -82,6 +82,9 @@ All tests in a loop with [`run_all_gls.sh`](evidence/run_all_gls.sh): `make clea
 
 <img width="1090" height="893" alt="image" src="https://github.com/user-attachments/assets/270a0e64-4c37-43c0-96b7-bac682115e6f" />
 
+<img width="930" height="275" alt="image" src="https://github.com/user-attachments/assets/4aefc762-e3e9-4351-9c7d-21e93ea71b50" />
+
+
 ## 4 · 🔎 What decided each result
 
 | Test | Line in the log |
