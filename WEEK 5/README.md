@@ -209,7 +209,7 @@ For `pll` the GL file has **23,825 signals** and the RTL file **19,080**. The ex
 
 ## 8 · ⚖️ RTL vs GLS comparison
 
-All 12 Caravel results match, including the two failures. No functional mismatch was seen. Small differences (a bigger GL waveform file, the text `(RTL)` printed by one testbench even in a GL run) are explained in [Phase 6](Phase6-rtl-vs-gls/README.md). Standalone: only `gpio_mgmt` finished inside my time limit and it matches. The other six did not give a result in 15 or 40 minutes because the gate-level management core is very large. They are recorded as not completed, not as mismatches.
+All 12 Caravel results match, including the two failures. No functional mismatch was seen. Small differences (a bigger GL waveform file, the text `(RTL)` printed by one testbench even in a GL run) are explained in [Phase 6](Phase6-rtl-vs-gls/README.md). Standalone: `gpio_mgmt`, `mem`, `uart` and `spi_master` finish and match Week 3 (the last three after an 8-hour background re-run). `timer`, `irq` and `debug` time out in RTL and GLS alike.
 
 ## 9 · 🐞 Debugging notes
 
@@ -221,7 +221,7 @@ All 12 Caravel results match, including the two failures. No functional mismatch
 | 4 | Netlist has no power pins | added 8 power ports to the copy |
 | 5 | `Could not find variable i` in 4 testbenches | declaration moved above the first task |
 | 6 | Missing standalone files | symlinks, leftover line commented, `RAM128` and `RAM256` added |
-| 7 | Standalone GLS runs very long | background run with time limits, 6 tests recorded as not completed |
+| 7 | Standalone GLS runs very long | background re-run with an 8-hour limit: 4 of 7 PASS, 3 time out as in RTL |
 
 Details: [Phase 7](Phase7-debugging/README.md).
 
@@ -269,14 +269,14 @@ Details: [Phase 7](Phase7-debugging/README.md).
 ## 11 · ⚠️ Open items, checklist and evidence
 
 **Open items**
-- Six standalone tests (`mem`, `uart`, `spi_master`, `timer`, `irq`, `debug`) did not finish inside the time limit. `mem`, `uart` and `spi_master` pass in Caravel GLS. Re-running them with a longer limit is the next step.
+- `mem`, `uart` and `spi_master` were re-run with an 8-hour limit and all PASS. `timer`, `irq` and `debug` time out in RTL too, so a timeout there is the expected result.
 - `pll` and `sysctrl` fail in RTL **and** GLS. The cause is not confirmed. My guess is the newer toolchain (GCC 13, newer `iverilog`), which can be tested with the course's original compiler.
 - Timing GLS with SDF (`GL_SDF`) was not part of the task and was not run.
 
 **Checklist**
 - [x] Gate-level netlist integrated correctly
 - [x] Makefile modified (existing flow extended)
-- [x] All standalone tests executed using GLS (6 of 7 hit the time limit, see Phase 3)
+- [x] All standalone tests executed using GLS (4 PASS; timer, irq and debug time out as in RTL, see Phase 3)
 - [x] All Caravel tests executed using GLS
 - [x] GLS results match RTL results (Caravel 12 of 12)
 - [x] GTKWave visualization completed
