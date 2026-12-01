@@ -37,12 +37,12 @@ Run every test in `tests-standalone` in gate-level mode, decide PASS or FAIL, an
 | Test | RTL Status (Week 3) | GLS Status |
 |---|---|---|
 | GPIO Mgmt | ✅ PASS | ✅ PASS |
-| mem | ✅ PASS | ⏱ Not completed (40 min limit) |
-| uart | ✅ PASS | ⏱ Not completed (40 min limit) |
+| mem | ✅ PASS | ✅ PASS |
+| uart | ✅ PASS | ✅ PASS |
 | timer | ❌ FAIL (timeout) | ⏱ No result in 15 min (RTL also times out) |
 | irq | ❌ FAIL (timeout) | ⏱ No result in 15 min (RTL also times out) |
 | debug | ❌ FAIL (timeout) | ⏱ No result in 15 min (RTL also times out) |
-| spi_master | ✅ PASS | ⏱ Not completed (40 min limit) |
+| spi_master | ✅ PASS | ✅ PASS |
 
 **Match with Week 3:** 1 of 7 confirmed (`gpio_mgmt`). The other 6 did not finish in the time limit, so they are not compared.
 
@@ -142,3 +142,6 @@ Result per test:
 **💡 What I learned:** the cost of gate-level simulation depends on how much of the chip is gate-level. Making only the block under test gate-level is much cheaper than making the whole SoC gate-level.
 
 **📝 Summary:** Only `gpio_mgmt` finished and matches Week 3 (PASS). The other 6 standalone tests gave no result inside my time limits because the gate-level management core is very large, so they are recorded as not completed. The same blocks pass in Caravel GLS.
+## 🔄 Update — 1 Dec 2026
+
+The standalone GLS of `mem`, `uart` and `spi_master` was re-run in the background with an 8-hour limit. All three finished and **PASS** (the testbench printed its `Monitor: ... passed` line). So standalone GLS is now **4 PASS** (`gpio_mgmt`, `mem`, `uart`, `spi_master`). `timer`, `irq` and `debug` were not re-run, because they time out in RTL too, so a timeout there is the expected result. Wherever this README says "not completed" for the first three tests, this update replaces it. Logs: `Phase3-standalone-gls/evidence/tests-standalone_<test>_long.txt`.
