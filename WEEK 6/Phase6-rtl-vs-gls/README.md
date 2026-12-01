@@ -59,6 +59,7 @@ grep Monitor gl_run.log
 
 <img width="1229" height="257" alt="image" src="https://github.com/user-attachments/assets/d6908a6d-58b6-468c-88ac-cc6e910a0f58" />
 
+<img width="1090" height="363" alt="image" src="https://github.com/user-attachments/assets/01d42a67-008d-4086-97a3-288075a4cd16" />
 
 ## 4 · 🐛 The mismatch I found
 
