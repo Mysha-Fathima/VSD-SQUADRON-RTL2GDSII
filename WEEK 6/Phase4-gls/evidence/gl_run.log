@@ -3,4 +3,4 @@ Monitor: N=2 edges=100 expected=100 PASS
 Monitor: N=3 edges=67 expected=66 PASS
 Monitor: N=4 edges=50 expected=50 PASS
 Monitor: clock_div test finished
-../tb.v:29: $finish called at 7345000 (1ps)
+tb.v:29: $finish called at 7345000 (1ps)
