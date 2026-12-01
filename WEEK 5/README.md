@@ -7,7 +7,7 @@
 ![Phases](https://img.shields.io/badge/phases-7-blue?style=for-the-badge)
 ![Caravel](https://img.shields.io/badge/Caravel%20GLS-10%20PASS%20·%202%20FAIL-brightgreen?style=for-the-badge)
 ![Match](https://img.shields.io/badge/match%20with%20RTL-12%2F12%20Caravel-brightgreen?style=for-the-badge)
-![Standalone](https://img.shields.io/badge/Standalone-1%20PASS%20·%206%20not%20completed-orange?style=for-the-badge)
+![Standalone](https://img.shields.io/badge/Standalone-4%20PASS%20·%203%20expected%20timeouts-orange?style=for-the-badge)
 
 **Author:** Mysha Fathima · **Period:** November 2026
 **Design:** `user_project_wrapper` (final ORFS netlist from Week 4)
@@ -88,19 +88,19 @@ pie showData
 | Suite | Total | GLS PASS | GLS FAIL | Not completed | Match with Week 3 |
 |---|---|---|---|---|---|
 | Caravel | 12 | 10 | 2 (`sysctrl` timeout, `pll`) | 0 | **12 / 12** |
-| Standalone | 7 | 1 | 0 | 6 (time limit) | 1 of 7 confirmed |
+| Standalone | 7 | 4 | 0 | 3 (timer, irq, debug) | 4 of 4 completed match |
 
 ### Standalone GLS result table
 
 | Test | RTL Status (Week 3) | GLS Status |
 |---|---|---|
 | GPIO Mgmt | ✅ PASS | ✅ PASS |
-| mem | ✅ PASS | ⏱ Not completed (40 min limit) |
-| uart | ✅ PASS | ⏱ Not completed (40 min limit) |
+| mem | ✅ PASS | ✅ PASS |
+| uart | ✅ PASS | ✅ PASS |
 | timer | ❌ FAIL (timeout) | ⏱ No result in 15 min (RTL also times out) |
 | irq | ❌ FAIL (timeout) | ⏱ No result in 15 min (RTL also times out) |
 | debug | ❌ FAIL (timeout) | ⏱ No result in 15 min (RTL also times out) |
-| spi_master | ✅ PASS | ⏱ Not completed (40 min limit) |
+| spi_master | ✅ PASS | ✅ PASS |
 
 ### Caravel GLS result table
 
