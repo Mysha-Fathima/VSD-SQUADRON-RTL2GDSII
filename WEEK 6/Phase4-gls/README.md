@@ -107,7 +107,8 @@ gls:
 
 **📸 SS 4.1 — Makefile and the netlist / model paths**
 
-<img width="900" src="PASTE_LINK_SS4_1" />
+<img width="1019" height="317" alt="image" src="https://github.com/user-attachments/assets/2a9103db-4f3e-4987-8508-87a27cd0b60f" />
+
 
 ## 6 · ▶️ GLS execution
 
