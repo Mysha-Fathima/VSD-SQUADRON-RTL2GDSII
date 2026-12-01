@@ -109,6 +109,8 @@ gls:
 
 <img width="1019" height="317" alt="image" src="https://github.com/user-attachments/assets/2a9103db-4f3e-4987-8508-87a27cd0b60f" />
 
+<img width="1283" height="56" alt="image" src="https://github.com/user-attachments/assets/a11d4d9c-4406-48ad-bc3c-f36b88aa9569" />
+
 
 ## 6 · ▶️ GLS execution
 
