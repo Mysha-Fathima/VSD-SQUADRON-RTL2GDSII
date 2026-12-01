@@ -85,7 +85,8 @@ grep -rEi "wns|tns|slack" ~/work/week6_collect/reports | head -10
 
 **📸 SS 3.2 — timing lines**
 
-<img width="900" src="PASTE_LINK_SS3_2" />
+<img width="1500" height="225" alt="image" src="https://github.com/user-attachments/assets/e57a273c-fff1-43ff-b369-4ea48343bd30" />
+
 
 ## 6 · 💻 Commands used
 
