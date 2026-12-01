@@ -91,6 +91,7 @@ Till Week 5 the steps were guided. In Week 6 I chose **one block myself** and to
 
 <img width="735" height="161" alt="image" src="https://github.com/user-attachments/assets/3c1595ae-9f71-494a-a424-f9c677d711cc" />
 
+<img width="1090" height="363" alt="image" src="https://github.com/user-attachments/assets/19fff19c-1613-4bf5-9d6e-0ea972d601c0" />
 
 ## 4 · 🔄 Flow in one picture
 
