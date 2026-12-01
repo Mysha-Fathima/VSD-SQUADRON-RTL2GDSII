@@ -126,7 +126,8 @@ pie showData
 
 **📸 SS W5.2 — Standalone summary table**
 
-<img width="1090" src="PASTE_LINK_SS_W5_2" />
+<img width="1090" height="144" alt="image" src="https://github.com/user-attachments/assets/10f95dbc-5118-4f60-b80d-d3f53144895f" />
+
 
 ## 4 · 📦 Netlist used
 
