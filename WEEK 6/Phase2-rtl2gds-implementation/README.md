@@ -145,7 +145,8 @@ Report: [`reports/2_floorplan_final.rpt`](evidence/reports/2_floorplan_final.rpt
 
 **📸 SS 2.5 — floorplan log or report**
 
-<img width="900" src="PASTE_LINK_SS2_5" />
+<img width="1455" height="425" alt="image" src="https://github.com/user-attachments/assets/f2812009-27c9-4914-bd97-c2a5d87f637a" />
+
 
 ### 6.3 Placement result
 Report: [`reports/3_detailed_place.rpt`](evidence/reports/3_detailed_place.rpt).
@@ -156,7 +157,8 @@ Report: [`reports/3_detailed_place.rpt`](evidence/reports/3_detailed_place.rpt).
 
 **📸 SS 2.6 — placement log or report**
 
-<img width="900" src="PASTE_LINK_SS2_6" />
+<img width="1547" height="437" alt="image" src="https://github.com/user-attachments/assets/cd98b322-dd88-4d3b-bb74-a07b0c06ba4c" />
+
 
 ### 6.4 CTS log
 Log: [`logs/4_1_cts.log`](evidence/logs/4_1_cts.log), report: [`reports/4_cts_final.rpt`](evidence/reports/4_cts_final.rpt). The block makes its own divided clock, so the clock tree is worth a look.
@@ -167,7 +169,8 @@ Log: [`logs/4_1_cts.log`](evidence/logs/4_1_cts.log), report: [`reports/4_cts_fi
 
 **📸 SS 2.7 — CTS log**
 
-<img width="900" src="PASTE_LINK_SS2_7" />
+<img width="1823" height="311" alt="image" src="https://github.com/user-attachments/assets/eb933433-368c-46b0-b774-088bddf7e545" />
+
 
 ### 6.5 Routing completion
 - Final design area **1511 µm²** at **36% utilization**.
@@ -180,7 +183,8 @@ Log: [`logs/4_1_cts.log`](evidence/logs/4_1_cts.log), report: [`reports/4_cts_fi
 
 **📸 SS 2.8 — routing completion (antenna and DRC lines)**
 
-<img width="900" src="PASTE_LINK_SS2_8" />
+<img width="1902" height="146" alt="image" src="https://github.com/user-attachments/assets/4b86c8b3-eadf-4a71-b3a4-655d20e074a9" />
+
 
 ### 6.6 Timing at 100 MHz ([`reports/6_finish.rpt`](evidence/reports/6_finish.rpt))
 
