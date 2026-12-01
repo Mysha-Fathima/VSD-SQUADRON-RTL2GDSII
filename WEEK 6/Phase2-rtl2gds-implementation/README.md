@@ -100,9 +100,6 @@ create_clock -name in -period 10 [get_ports in]
 
 <img width="1090" height="192" alt="image" src="https://github.com/user-attachments/assets/f22b9f8d-f654-4bcb-ab68-658c1a2aebfd" />
 
-<img width="1090" height="164" alt="image" src="https://github.com/user-attachments/assets/80cd1e63-7968-4e8d-bc2e-4fddf2b0b059" />
-
-
 ## 5 · ▶️ Running the flow
 
 ```bash
