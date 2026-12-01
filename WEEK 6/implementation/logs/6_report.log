@@ -1,0 +1,69 @@
+OpenROAD 26Q4-2390-g1df36bc6d5 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 4 thread(s).
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1795166754-e465921f.blib
+read_db ./results/sky130hd/clock_div/base/6_1_fill.odb
+read_sdc ./results/sky130hd/clock_div/base/6_1_fill.sdc
+source /home/mysha/OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl
+write_sdc -no_timestamp ./results/sky130hd/clock_div/base/6_final.sdc
+write_db ./results/sky130hd/clock_div/base/6_final.odb
+Deleted 0 routing obstructions
+Warning: master sky130_ef_sc_hd__decap_12 has signal pins but no liberty cell
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[INFO RCX-0435] Reading extraction model file /home/mysha/OpenROAD-flow-scripts/flow/platforms/sky130hd/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation clock_div (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 540 rc segments
+[INFO RCX-0439] Coupling Cap extraction clock_div ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 56% of 1023 wires extracted
+[INFO RCX-0442] 100% of 1023 wires extracted
+[INFO RCX-0045] Extract 159 nets, 695 rsegs, 695 caps, 855 ccs
+[INFO RCX-0443] 159 nets finished
+[INFO PSM-0040] All shapes on net VDD are connected.
+########## IR report #################
+Net              : VDD
+Corner           : default
+Total power      : 2.44e-04 W
+Supply voltage   : 1.80e+00 V
+Worstcase voltage: 1.80e+00 V
+Average voltage  : 1.80e+00 V
+Average IR drop  : 1.74e-05 V
+Worstcase IR drop: 7.66e-05 V
+Percentage drop  : 0.00 %
+######################################
+[INFO PSM-0040] All shapes on net VSS are connected.
+########## IR report #################
+Net              : VSS
+Corner           : default
+Total power      : 2.44e-04 W
+Supply voltage   : 0.00e+00 V
+Worstcase voltage: 5.97e-05 V
+Average voltage  : 1.63e-05 V
+Average IR drop  : 1.63e-05 V
+Worstcase IR drop: 5.97e-05 V
+Percentage drop  : 0.00 %
+######################################
+Cell type report:                       Count       Area
+  Fill cell                               424    2632.52
+  Tap cell                                 50      62.56
+  Clock buffer                              9     111.36
+  Timing Repair Buffer                      6      26.28
+  Inverter                                 11      41.29
+  Clock inverter                            3      11.26
+  Sequential cell                          25     621.85
+  Multi-Input combinational cell           92     636.86
+  Total                                   620    4143.97
+Report metrics stage 6, finish...
+
+==========================================================================
+finish report_design_area
+--------------------------------------------------------------------------
+Design area 1511 um^2 36% utilization.
+[WARNING GUI-0076] Could not find the Qt platform plugin "wayland" in ""
+Elapsed time: 0:04.28[h:]min:sec. CPU time: user 3.45 sys 0.81 (99%). Peak memory: 174376KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+6_report                             4        4     1.00      170 N/A

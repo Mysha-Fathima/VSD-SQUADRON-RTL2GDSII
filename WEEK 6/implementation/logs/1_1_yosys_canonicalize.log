@@ -1,0 +1,26 @@
+Yosys 0.71+59 (git sha1 d9358f38c, Release, Clang /usr/bin/clang++ 21.1.8)
+Using ABC speed script.
+1. Executing Liberty frontend: /home/mysha/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+2. Executing Liberty frontend: /home/mysha/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+3. Executing Verilog-2005 frontend: /home/mysha/OpenROAD-flow-scripts/flow/designs/src/clock_div/clock_div.v
+4. Executing Verilog-2005 frontend: /home/mysha/OpenROAD-flow-scripts/flow/platforms/sky130hd/cells_clkgate_hd.v
+5. Executing HIERARCHY pass (managing design hierarchy).
+6. Executing AST frontend in derive mode using pre-parsed AST for module `\clock_div'.
+6.1. Analyzing design hierarchy..
+6.2. Executing AST frontend in derive mode using pre-parsed AST for module `\odd'.
+6.3. Executing AST frontend in derive mode using pre-parsed AST for module `\even'.
+6.4. Analyzing design hierarchy..
+6.5. Analyzing design hierarchy..
+7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Warning: Ignoring module odd because it contains processes (run 'proc' command first).
+Warning: Ignoring module clock_div because it contains processes (run 'proc' command first).
+Warning: Ignoring module even because it contains processes (run 'proc' command first).
+8. Executing RTLIL backend.
+Warnings: 3 unique messages, 3 total
+End of script. Logfile hash: 033e80332c, time: 0.81s, user: 0.29s, system: 0.24s, MEM: 27.44 MB peak
+Yosys 0.71+59 (git sha1 d9358f38c, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 64% 4x read_liberty (0 sec), 27% 2x write_rtlil (0 sec), ...
+Elapsed time: 0:00.87[h:]min:sec. CPU time: user 0.53 sys 0.39 (105%). Peak memory: 28232KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+1_1_yosys_canonicalize .rtlil        0        1     1.06       27 e6a6ac2e9c
