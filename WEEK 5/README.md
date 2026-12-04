@@ -313,6 +313,4 @@ Details: [Phase 7](Phase7-debugging/README.md).
 **Week 5 complete · gate-level wrapper simulated · Caravel 12 of 12 match RTL**
 
 </div>
-## 🔄 Update — 1 Dec 2026
 
-The standalone GLS of `mem`, `uart` and `spi_master` was re-run in the background with an 8-hour limit. All three finished and **PASS** (the testbench printed its `Monitor: ... passed` line). So standalone GLS is now **4 PASS** (`gpio_mgmt`, `mem`, `uart`, `spi_master`). `timer`, `irq` and `debug` were not re-run, because they time out in RTL too, so a timeout there is the expected result. Wherever this README says "not completed" for the first three tests, this update replaces it. Logs: `Phase3-standalone-gls/evidence/tests-standalone_<test>_long.txt`.
