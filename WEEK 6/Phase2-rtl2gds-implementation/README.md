@@ -227,7 +227,7 @@ No path is late, so the block meets 100 MHz.
 - [x] Final GDS generated
 
 ---
-**💡 What I learned:** setting up a new design in ORFS is mostly two small files, `config.mk` and `constraint.sdc`. The errors came from the environment (Python, Yosys path, macro), not from the flow.
+**💡 What I learned:** Setting up the design in ORFS was only two small files. Most of the time went on environment errors: the Python path, the Yosys path and a missing macro.
 
 ---
-**📝 Summary:** I ran the full ORFS flow on `clock_div` at 100 MHz. It produced 134 cells, 0 antenna violations, timing met (WNS 0.00) and a final GDS. Three set-up errors on the way are in [Phase 7](../Phase7-debugging/README.md).
+**📝 Summary:** I ran `clock_div` from RTL to GDS at 100 MHz. Timing is met, it has 134 cells and no antenna violations, and the GDS was generated.

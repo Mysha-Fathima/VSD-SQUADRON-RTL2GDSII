@@ -296,11 +296,12 @@ Details: [Phase 7](Phase7-debugging/README.md).
 
 ## 12 · 💡 What I learned
 
-- RTL and gate-level are two views of the same design, and GLS is the check that they agree.
-- Only the block under test needs to be gate-level. The rest can stay RTL.
-- Most of GLS is plumbing: file lists, cell models and power pins.
-- A test that fails in both RTL and GLS points to the test or the setup, not to the netlist.
-- A newer toolchain breaks old projects in small ways, so I read the first error and fix its kind.
+- RTL and gate-level are two views of the same design, and GLS is how I check that they agree.
+- Only the block under test needs to be gate-level, the rest can stay RTL.
+- My Codespaces quota ran out, so I moved everything to WSL on my laptop and sent the long runs to the background.
+- Most of the work was plumbing: file lists, cell models and power pins.
+- When a test fails in both RTL and GLS, the problem is in the test or the setup, not in the netlist.
+- Newer tools broke some old files, so I fixed them one error at a time.
 
 ## 🔭 What I would do next
 
@@ -313,4 +314,3 @@ Details: [Phase 7](Phase7-debugging/README.md).
 **Week 5 complete · gate-level wrapper simulated · Caravel 12 of 12 match RTL**
 
 </div>
-

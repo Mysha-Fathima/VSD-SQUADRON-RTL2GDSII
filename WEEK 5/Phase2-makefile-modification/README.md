@@ -164,6 +164,6 @@ The test folders already knew how to run a gate-level simulation. They just assu
 - [x] No missing module or library errors in the Caravel runs
 - [x] Changes explained
 
-**💡 What I learned:** a Makefile with `?=` can be controlled from outside, so I did not edit 19 files for paths. Also, "No such file" needs a file added, while "already declared" needs a file removed.
+**💡 What I learned:** Most of the work here was fixing small things like the `-march` flag, missing files and duplicate modules, not writing anything new. I started backing up a file before editing it, and comparing full file paths, not just names, when removing duplicates.
 
-**📝 Summary:** I kept the Week 3 flow and changed only what was needed: paths, the `zicsr` flag, the parts list and the wrapper file. The simulator now builds a design with a gate-level wrapper, and the first test (`gpio_mgmt`) passes.
+**📝 Summary:** I extended my Week 3 flow instead of making a new one: a settings file for the paths, the `zicsr` flag in 20 Makefiles, my netlist as the wrapper, and a new include list with the PDK cell models.

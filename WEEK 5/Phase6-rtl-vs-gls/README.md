@@ -64,7 +64,7 @@ flowchart LR
 |---|---|---|
 | Both PASS | 1 | ✅ |
 | Both FAIL (timeout) | 0 confirmed | – |
-| Not completed in the GLS time limit | 6 | not comparable |
+| Timeout in RTL and GLS (`timer`, `irq`, `debug`) | 3 | same result in both |
 
 ## 4 · 🌊 Waveform and log comparison
 
@@ -130,9 +130,6 @@ No functional mismatch in any Caravel test. Small differences I noticed:
 - [x] Differences explained
 - [x] Standalone comparison filled in
 
-**💡 What I learned:** matching a failure is as valuable as matching a pass, because it shows the netlist reproduces the RTL behaviour, good or bad.
+**💡 What I learned:** A test that fails in both RTL and GLS points to the test or the setup, not to the netlist.
 
-**📝 Summary:** for all 12 Caravel tests the gate-level result equals the RTL result, and the two waveforms I checked behave the same. The only differences are file size and extra cell signals, which are expected. Standalone: only `gpio_mgmt` finished and it matches, the other six hit my time limit and are not compared.
-## 🔄 Update — 1 Dec 2026
-
-The standalone GLS of `mem`, `uart` and `spi_master` was re-run in the background with an 8-hour limit. All three finished and **PASS** (the testbench printed its `Monitor: ... passed` line). So standalone GLS is now **4 PASS** (`gpio_mgmt`, `mem`, `uart`, `spi_master`). `timer`, `irq` and `debug` were not re-run, because they time out in RTL too, so a timeout there is the expected result. Wherever this README says "not completed" for the first three tests, this update replaces it. Logs: `Phase3-standalone-gls/evidence/tests-standalone_<test>_long.txt`.
+**📝 Summary:** All 12 Caravel results match, including the two failures. In standalone, the tests that finished match too, and `timer`, `irq` and `debug` time out in both.

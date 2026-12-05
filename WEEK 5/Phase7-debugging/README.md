@@ -64,7 +64,7 @@ flowchart TD
 | 9 | Standalone: `gl/mgmt_core.v`, `gl/DFFRAM.v` missing | `iverilog` | symlink, leftover line commented | ✅ |
 | 10 | Standalone: `Unknown module type RAM128 / RAM256` | `iverilog` | appended both to the include list | ✅ |
 | 11 | RTL re-run failed: numbered `gpio_defaults` files and `debug_regs` | `iverilog` | commented the numbered lines, added `debug_regs.v` | ✅ |
-| 12 | Standalone GLS does not finish in 40 minutes | runtime | see section 4.5 | ⚠️ documented |
+| 12 | Standalone GLS runs very long | runtime | I re-ran `mem`, `uart` and `spi_master` in the background with an 8-hour limit, see section 4. |
 
 ## 4 · 🧪 The main issues in detail
 
@@ -161,7 +161,7 @@ My first result-reading script missed lowercase `passed` and other wording (`UAR
 ## 8 · 📌 Final status and summary
 
 - **Caravel:** no mismatch, 12 of 12 match Week 3.
-- **Standalone:** only `gpio_mgmt` finished (PASS). The other six hit the time limit and are recorded as not completed.
+- **Standalone:** `gpio_mgmt`, `mem`, `uart` and `spi_master` pass. `timer`, `irq` and `debug` time out in RTL as well, so that matches.
 - **`pll` and `sysctrl`:** fail in RTL and in GLS. The cause is not confirmed. My guess is the newer toolchain (GCC 13 and a newer `iverilog`), which can be tested with the course's original compiler.
 
 **✅ Checklist**
@@ -177,7 +177,4 @@ My first result-reading script missed lowercase `passed` and other wording (`UAR
 - "No such file" needs a file added, "already declared" needs a file removed.
 - A backup before each edit makes changes easy to show and undo.
 
-**📝 Summary:** no functional mismatch was found. The work was making the gate-level flow compile: a compiler flag, missing and duplicate files in the include lists, missing power pins in the netlist and a testbench declaration order. Standalone gate-level runs are slow because of the very large management core.
-## 🔄 Update — 1 Dec 2026
-
-The standalone GLS of `mem`, `uart` and `spi_master` was re-run in the background with an 8-hour limit. All three finished and **PASS** (the testbench printed its `Monitor: ... passed` line). So standalone GLS is now **4 PASS** (`gpio_mgmt`, `mem`, `uart`, `spi_master`). `timer`, `irq` and `debug` were not re-run, because they time out in RTL too, so a timeout there is the expected result.
+**📝 Summary:** I solved seven problems here, from the `zicsr` flag to duplicate modules and testbench declarations. The table above has the cause and fix of each.

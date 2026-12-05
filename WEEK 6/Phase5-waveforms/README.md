@@ -96,7 +96,7 @@ Synthesis flattened `even_0` and `odd_0` into gates, so the cell names inside `d
 - [x] At least 3 key signals explained (4 explained)
 
 ---
-**💡 What I learned:** a waveform makes the divider easy to see. The `out` trace gets thinner each time `N` grows. At gate level the names change to `_116_` and similar, but the behaviour stays the same.
+**💡 What I learned:** The `out` signal is easy to read: it gets thinner each time N grows. Inside the gate-level design the names change to `_116_` and similar, but the behaviour is the same.
 
 ---
-**📝 Summary:** the gate-level waveform shows `out` slowing down as `N` goes 2 → 3 → 4, with a reset pulse before each step, and it looks the same as the RTL waveform.
+**📝 Summary:** The gate-level waveform shows `out` slowing down for N = 2, 3, 4 with a reset pulse before each step, the same as the RTL.

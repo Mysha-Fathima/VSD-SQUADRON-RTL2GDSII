@@ -195,13 +195,10 @@ gtkwave clock_div.vcd &
 
 ## 8 · 💡 What I learned
 
-- A block can fail only because a **small file is missing** (`defines.v` gave the macro `CLK_DIV`).
-- Tools are strict in different ways: Yosys accepted `-DCLK_DIV=2`, but `iverilog` needed the sized `3'b010`.
-- A GLS pass means the netlist matches the RTL **for my test**, so a good testbench matters.
-- An **asynchronous reset** needs a real falling edge, so the testbench must start with `resetb = 1`.
-- Most of the work was plumbing: paths, tool locations, defines and PDK cell models.
-
----
+- A block can fail for a small reason: `clock_div` needs `defines.v` for the `CLK_DIV` macro, and I had copied only one file.
+- Yosys accepted `-DCLK_DIV=2`, but `iverilog` wanted the sized value `3'b010`.
+- My testbench started with `resetb = 0`, so the asynchronous reset never saw a falling edge in the RTL run. The failure was in my testbench, not in the netlist.
+- A GLS pass only means the netlist matches the RTL for the test I wrote, so the testbench matters.
 
 <div align="center">
 

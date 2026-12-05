@@ -150,6 +150,6 @@ This is a testbench rule, not a netlist problem.
 - [x] Compared with Week 3
 - [x] Testbench issue fixed and documented
 
-**💡 What I learned:** a test result is a line printed by the testbench, so I read the log and not the Makefile. A failure that appears in both RTL and GLS points to the test or the setup, not to the netlist.
+**💡 What I learned:** I take the result from the `Monitor` line printed by the testbench, not from `make`, because `make` finishes even when a test times out.
 
-**📝 Summary:** all 12 Caravel tests ran with the gate-level wrapper. 10 pass and 2 fail (`pll`, `sysctrl`), exactly like Week 3.
+**📝 Summary:** I ran all 12 Caravel tests in GLS. 10 pass and 2 fail (`pll` and `sysctrl`). The same two fail in RTL, so all 12 match Week 3.

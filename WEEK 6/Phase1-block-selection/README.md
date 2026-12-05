@@ -151,7 +151,7 @@ So the lowest bit of `N` selects the odd or the even divider.
 - [x] List of dependent RTL files
 
 ---
-**💡 What I learned:** a block can depend on a small file outside it. `defines.v` was easy to miss, and it was my first real error in Phase 2.
+**💡 What I learned:** I first wanted `timer`, but it is not a separate RTL file. `clock_div` looked simple, but it needs `defines.v`, and that gave me my first error later.
 
 ---
-**📝 Summary:** I chose `clock_div` because it is small, has a real hierarchy and is easy to verify. Its top module has ports `in`, `N`, `resetb` and `out`, it contains `even_0` and `odd_0`, and it depends on `defines.v` for the macro `CLK_DIV`.
+**📝 Summary:** I chose `clock_div` because it is small, has `even` and `odd` sub-modules and is easy to check by counting output edges. The top module has `in`, `N`, `resetb` and `out`, and it depends on `defines.v`.

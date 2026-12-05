@@ -98,7 +98,7 @@ So the mismatch was in the **testbench**, not in the design or the netlist.
 - [x] Mismatch root cause identified and resolved
 
 ---
-**💡 What I learned:** a failure in only one simulation is a hint to look at the testbench and its reset, not only at the design.
+**💡 What I learned:** When only one run fails, I should look at the testbench and its reset first, not only at the design.
 
 ---
-**📝 Summary:** RTL and GLS give identical results for N = 2, 3 and 4. The only mismatch came from my testbench starting with `resetb = 0`, and starting it at 1 fixed it.
+**📝 Summary:** RTL and GLS give the same results. The only mismatch was my testbench starting with `resetb = 0`, and starting it at 1 fixed it.

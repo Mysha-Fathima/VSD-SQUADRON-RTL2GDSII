@@ -146,7 +146,7 @@ make gls
 - [x] GLS matches the expected behaviour
 
 ---
-**💡 What I learned:** GLS needs the netlist plus a simulation model for every cell, and the testbench verdict, not the exit code, is the real result.
+**💡 What I learned:** GLS needs the netlist plus a model for every cell, and I trust the `Monitor` line of the testbench as the result.
 
 ---
-**📝 Summary:** I simulated `6_final.v` with the sky130 cell models using one shared testbench. GLS compiled cleanly and passed for N = 2, 3 and 4.
+**📝 Summary:** I simulated `6_final.v` with the sky130 models, using the same testbench as the RTL. It compiled with no errors and passed for N = 2, 3 and 4.

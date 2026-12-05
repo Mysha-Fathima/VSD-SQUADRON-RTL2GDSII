@@ -273,10 +273,7 @@ flowchart LR
 
 ## 💡 Key Takeaways
 
-- Most real design work is **plumbing**: paths, defines, models and tool versions.
-- A GLS pass only proves the netlist matches the RTL **for my test**, so a good testbench matters.
-- An asynchronous reset needs a real edge, and gate-level and RTL can react differently to a missing one.
-- Reading the **first** error in a log and proving each fix saves the most time.
+Most of the real work was small things: file paths, a missing define, a tool that was one version too new. A passing GLS only proves the netlist matches the RTL for the test I wrote, so the testbench matters. Reading the first error in a log and then proving the fix saved me more time than guessing.
 
 ---
 

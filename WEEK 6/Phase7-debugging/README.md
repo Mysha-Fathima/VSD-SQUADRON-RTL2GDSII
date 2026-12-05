@@ -118,7 +118,7 @@ flowchart LR
 - [x] Key learnings written
 
 ---
-**💡 What I learned:** most of the time went into set-up problems, not the design. Reading the first error and proving each fix made the difference.
+**💡 What I learned:** Most of my time went to set-up problems, not the design. Reading the first error and checking each fix with logs and `diff` helped the most.
 
 ---
-**📝 Summary:** I faced 8 issues, from the Python and Yosys paths to a macro and a testbench reset. All were fixed and documented, and the block finished RTL → GDS → GLS with RTL and GLS matching.
+**📝 Summary:** I faced 8 issues, from the Python and Yosys paths to a macro and a testbench reset. All are fixed, and the block went from RTL to GDS to GLS.

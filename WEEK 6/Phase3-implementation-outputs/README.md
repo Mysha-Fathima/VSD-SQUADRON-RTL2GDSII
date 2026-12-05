@@ -111,7 +111,7 @@ grep -rEi "wns|tns|slack" ~/work/week6_collect/reports | head -10
 - [x] Timing report at 100 MHz
 
 ---
-**💡 What I learned:** every flow stage writes its own file, so I can pick the stage I need. `6_final.v` is the right one for simulation.
+**💡 What I learned:** Every stage writes its own file, so `6_final.v` is the one to use for simulation.
 
 ---
-**📝 Summary:** all required outputs were collected and are in this folder, with the final GDSII at 465 KB and timing met at 100 MHz.
+**📝 Summary:** I collected the synthesized and final netlists, the routed and filled databases, DEF, GDSII and the timing report in this folder.

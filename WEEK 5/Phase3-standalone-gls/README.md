@@ -107,12 +107,12 @@ Result per test:
 | Test | Log line that decided the result | Comment |
 |---|---|---|
 | gpio_mgmt | `Monitor: Test Mgmt GPIO (GL) Passed` | matches RTL |
-| mem | no `Monitor` line in 40 min | passes in Caravel GLS, so this is a runtime limit |
-| uart | no `Monitor` line in 40 min | passes in Caravel GLS, so this is a runtime limit |
+| mem | PASS in the 8-hour background run | all four `mem` checks printed `passed` |
+| uart | PASS in the 8-hour background run | `Test UART (GL) passed` |
 | timer | no `Monitor` line in 15 min | RTL also ends in a timeout, consistent |
 | irq | no `Monitor` line in 15 min | RTL also ends in a timeout, consistent |
 | debug | no `Monitor` line in 15 min | RTL also ends in a timeout, consistent |
-| spi_master | no `Monitor` line in 40 min | passes in Caravel GLS, so this is a runtime limit |
+| spi_master | PASS in the 8-hour background run | `Test SPI Master (GL) Passed` |
 
 ## 7 · 💻 Commands used
 
@@ -139,9 +139,6 @@ Result per test:
 - [x] All 7 results recorded
 - [x] Comparison with Week 3 written
 
-**💡 What I learned:** the cost of gate-level simulation depends on how much of the chip is gate-level. Making only the block under test gate-level is much cheaper than making the whole SoC gate-level.
+**💡 What I learned:** Gate-level runs are very slow. Only `gpio_mgmt` finished in my first try, so I ran `mem`, `uart` and `spi_master` again in the background with an 8-hour limit, and all three passed.
 
-**📝 Summary:** Only `gpio_mgmt` finished and matches Week 3 (PASS). The other 6 standalone tests gave no result inside my time limits because the gate-level management core is very large, so they are recorded as not completed. The same blocks pass in Caravel GLS.
-## 🔄 Update — 1 Dec 2026
-
-The standalone GLS of `mem`, `uart` and `spi_master` was re-run in the background with an 8-hour limit. All three finished and **PASS** (the testbench printed its `Monitor: ... passed` line). So standalone GLS is now **4 PASS** (`gpio_mgmt`, `mem`, `uart`, `spi_master`). `timer`, `irq` and `debug` were not re-run, because they time out in RTL too, so a timeout there is the expected result. Wherever this README says "not completed" for the first three tests, this update replaces it. Logs: `Phase3-standalone-gls/evidence/tests-standalone_<test>_long.txt`.
+**📝 Summary:** `gpio_mgmt`, `mem`, `uart` and `spi_master` pass in standalone GLS. `timer`, `irq` and `debug` time out, but they time out in RTL as well, so that matches Week 3.

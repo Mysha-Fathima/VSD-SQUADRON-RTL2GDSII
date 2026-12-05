@@ -143,6 +143,6 @@ GTKWave steps: click the scope in **SST** → select signals → **Insert** → 
 - [x] At least 3 key signals identified (7 listed)
 - [x] RTL and GL compared with the same signal list
 
-**💡 What I learned:** saving the signal list and loading it in the second window is the easiest way to compare two runs, and red in a waveform is not always a bug.
+**💡 What I learned:** Opening both waveforms with the same signal list made the comparison easy. The gate-level file had more signals (23,825 against 19,080 for `pll`) because of the gates inside the wrapper.
 
-**📝 Summary:** I opened the waveforms of one passing and one failing test in RTL and in gate-level mode, with the same signals. The activity matches in both, and the GL file has about 4,700 extra signals, which shows the gate-level netlist is really simulated.
+**📝 Summary:** I compared the RTL and gate-level waveforms of `gpio_mgmt` (pass) and `pll` (fail) in GTKWave, and they behave the same.

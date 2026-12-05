@@ -115,7 +115,7 @@ The PDK itself is installed in [Phase 2](../Phase2-makefile-modification/README.
 - [x] Reason for the choice written down
 
 ---
-**💡 What I learned:** the netlist alone is not enough. Each gate is a cell name, and the simulator needs a Verilog model for every one of them.
+**💡 What I learned:** I thought the netlist alone was enough, but every gate in it is a cell name and the simulator needs a model for each one. Checking all 36 first saved me from errors later.
 
 ---
-**📝 Summary:** I used the final ORFS netlist `6_final.v` of `user_project_wrapper`. It uses 36 sky130 cells and all have models in the library, so it is ready to be plugged into the verification flow in Phase 2.
+**📝 Summary:** I picked the final ORFS netlist (`6_final.v`) of `user_project_wrapper` from Week 4. It uses 36 sky130 cells and all of them have models in the PDK, so I could move on to changing the flow.
