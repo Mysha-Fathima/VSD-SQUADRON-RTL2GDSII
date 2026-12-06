@@ -5,6 +5,7 @@
   <img src="https://img.shields.io/badge/Domain-VLSI%20Physical%20Design-purple?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Focus-RTL--to--GDSII-orange?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Progress-All%206%20Weeks%20Completed-brightgreen?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Board%20Boot-Flashed%20and%20Verified-brightgreen?style=for-the-badge" />
 </p>
 
 <p align="center">
@@ -177,6 +178,15 @@ The work is organised week-wise and phase-wise, with diagrams, evidence files, l
 
 </details>
 
+<details>
+<summary><b>🔌 Board Boot — VSDSquadron (VSD0255)</b></summary>
+
+**Focus:** I powered up the real VSDSquadron board, followed Sir's video, compiled `blink_led` for my part number `VSD0255`, and flashed it to the board over USB from WSL. The flash script wrote 2552 bytes, the read-back compare passed for every address, and four blue LEDs were lit on the board.
+
+[🔌 View Board Boot README](BOARD-BOOT/README.md)
+
+</details>
+
 ---
 
 ## 🔄 RTL-to-GDSII Implementation Flow
@@ -266,7 +276,8 @@ flowchart LR
     C --> D["Week 4<br/>Wrapper RTL-to-GDS"]
     D --> E["Week 5<br/>Gate-Level Simulation"]
     E --> F["Week 6<br/>Independent Block: RTL → GDS → GLS"]
-    F --> G["🚀 Further VLSI Learning"]
+    F --> G["BOARD BOOTING"]
+    G --> H["🚀 Further VLSI Learning"]
 ```
 
 ---
@@ -274,6 +285,12 @@ flowchart LR
 ## 💡 Key Takeaways
 
 Most of the real work was small things: file paths, a missing define, a tool that was one version too new. A passing GLS only proves the netlist matches the RTL for the test I wrote, so the testbench matters. Reading the first error in a log and then proving the fix saved me more time than guessing.
+
+---
+
+## 🔌 Board Boot (VSDSquadron)
+
+My notes from running `blink_led` on the real board: [BOARD-BOOT/README.md](BOARD-BOOT/README.md)
 
 ---
 
