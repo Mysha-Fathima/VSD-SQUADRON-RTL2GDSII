@@ -13,6 +13,8 @@
 **Example:** `blink_led` · **Part:** `VSD0255` · **Host:** WSL2 Ubuntu 24.04
 **Firmware repository:** [vsdip/vsdsquadron](https://github.com/vsdip/vsdsquadron)
 
+<img width="756" height="380" alt="image" src="https://github.com/user-attachments/assets/43243c71-691c-43a2-b38a-5f772497f7d7" />
+
 </div>
 
 ---
